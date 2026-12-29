@@ -156,8 +156,8 @@ export const defaultProjects: Project[] = [
       'We developed a community-first GTM approach that prioritized authentic experiences over transactions. Through strategic partnerships, curated event experiences, and a focus on sustainability, we built a platform people trust and love.',
     advantageGained:
       'Announce Africa grew to 5K+ active community members within 6 months. The platform coordinated 20+ successful events, established partnerships with 15+ major event organizers, and increased ticket sales by 280% year-over-year.',
-    image: 'https://static.readdy.ai/image/f4a2a26b11f27f3319c3aa0e3efbc59d/announce-africa-event.jpg',
-    coverImage: 'https://static.readdy.ai/image/f4a2a26b11f27f3319c3aa0e3efbc59d/announce-cover.jpg',
+    image: 'https://storage.helloreaddy.io/project_files/704cdbcc-58e1-4abd-9d0c-a8130fbaca06/3a23efe7-6096-4e75-b38e-e05c8e1a2023_compressed_WhatsApp-Image-2025-02-13-at-18.22.08_105de2bd.webp',
+    coverImage: 'https://storage.helloreaddy.io/project_files/704cdbcc-58e1-4abd-9d0c-a8130fbaca06/3a23efe7-6096-4e75-b38e-e05c8e1a2023_compressed_WhatsApp-Image-2025-02-13-at-18.22.08_105de2bd.webp',
     tags: ['GTM Strategy', 'Community Building', 'Event Coordination', 'Partnerships'],
     metrics: [
       { label: 'Community Members', value: '5K+' },
@@ -184,8 +184,8 @@ export const defaultProjects: Project[] = [
       'We developed a multi-layered launch strategy combining high-profile brand partnerships, traditional PR with major publications (The Sun, Vanguard, Guardian, BusinessDay), and a UGC/influencer amplification campaign. We also created a cohesive brand identity system for JuliRose and all sub-brands.',
     advantageGained:
       'JuliRose Hotel launched with partnerships from 4 premium spirits brands. The PR campaign generated coverage in 4+ major publications and reached 2M+ people. Occupancy rates hit 78% within the first 60 days, with the restaurant becoming a top dining destination.',
-    image: 'https://static.readdy.ai/image/f4a2a26b11f27f3319c3aa0e3efbc59d/julirose-hotel-luxury.jpg',
-    coverImage: 'https://static.readdy.ai/image/f4a2a26b11f27f3319c3aa0e3efbc59d/julirose-cover.jpg',
+    image: 'https://readdy.ai/api/search-image?query=luxury%20boutique%20hotel%20interior%20with%20elegant%20restaurant%20and%20cafe%20sophisticated%20hospitality%20brand%20with%20premium%20spirits%20display%20featuring%20hennessy%20and%20moet%20champagne%20upscale%20modern%20design%20with%20warm%20lighting%20professional%20hospitality%20photography%20refined%20and%20welcoming%20atmosphere&width=900&height=600&seq=julirose-cover-v2&orientation=landscape',
+    coverImage: 'https://readdy.ai/api/search-image?query=luxury%20boutique%20hotel%20interior%20with%20elegant%20restaurant%20and%20cafe%20sophisticated%20hospitality%20brand%20with%20premium%20spirits%20display%20featuring%20hennessy%20and%20moet%20champagne%20upscale%20modern%20design%20with%20warm%20lighting%20professional%20hospitality%20photography%20refined%20and%20welcoming%20atmosphere&width=900&height=600&seq=julirose-cover-v2&orientation=landscape',
     tags: ['Brand Launch', 'PR Strategy', 'Partnerships', 'Brand Identity'],
     metrics: [
       { label: 'Premium Partners', value: '4' },
@@ -212,8 +212,8 @@ export const defaultProjects: Project[] = [
       'We took Jazzy Burger directly to the people with street activations, voxpop interviews that captured real reactions, and a memorable GTCO Food Festival presence. Every activation was designed to create shareable moments and genuine connections.',
     advantageGained:
       'The "Jazzy Burger on the Street" campaign generated 3.5M+ social impressions and 850K+ video views. The GTCO Food Festival activation resulted in 2K+ direct sales and 15K+ new social followers. Brand awareness in Lagos increased by 67%.',
-    image: 'https://static.readdy.ai/image/f4a2a26b11f27f3319c3aa0e3efbc59d/jazzy-burger-food.jpg',
-    coverImage: 'https://static.readdy.ai/image/f4a2a26b11f27f3319c3aa0e3efbc59d/jazzy-cover.jpg',
+    image: 'https://readdy.ai/api/search-image?query=street%20food%20activation%20with%20gourmet%20burger%20brand%20vibrant%20lagos%20street%20scene%20with%20food%20festival%20booth%20people%20enjoying%20burgers%20and%20engaging%20with%20brand%20ambassadors%20conducting%20voxpop%20interviews%20energetic%20urban%20atmosphere%20authentic%20street%20photography%20style%20colorful%20and%20lively%20scene&width=900&height=600&seq=jazzy-cover-v2&orientation=landscape',
+    coverImage: 'https://readdy.ai/api/search-image?query=street%20food%20activation%20with%20gourmet%20burger%20brand%20vibrant%20lagos%20street%20scene%20with%20food%20festival%20booth%20people%20enjoying%20burgers%20and%20engaging%20with%20brand%20ambassadors%20conducting%20voxpop%20interviews%20energetic%20urban%20atmosphere%20authentic%20street%20photography%20style%20colorful%20and%20lively%20scene&width=900&height=600&seq=jazzy-cover-v2&orientation=landscape',
     tags: ['Experiential Marketing', 'Brand Activation', 'Content Creation', 'Cultural Strategy'],
     metrics: [
       { label: 'Social Impressions', value: '3.5M+' },
@@ -240,8 +240,8 @@ export const defaultProjects: Project[] = [
       'We created a promotion-driven growth strategy combining limited-time discounts, UGC campaigns that showcased real customer experiences, influencer partnerships for reach, and a content series that gave the brand a distinct voice and personality.',
     advantageGained:
       'Eve After Dark achieved 180% sales growth during the campaign period. The UGC campaign generated 500+ customer posts and 2.2M+ impressions. Average order value increased by 28%, and the brand became a top-rated cloud kitchen on delivery platforms.',
-    image: 'https://static.readdy.ai/image/f4a2a26b11f27f3319c3aa0e3efbc59d/eve-after-dark-food.jpg',
-    coverImage: 'https://static.readdy.ai/image/f4a2a26b11f27f3319c3aa0e3efbc59d/eve-cover.jpg',
+    image: 'https://readdy.ai/api/search-image?query=modern%20cloud%20kitchen%20food%20delivery%20brand%20with%20delicious%20gourmet%20meals%20beautifully%20plated%20dishes%20contemporary%20food%20photography%20vibrant%20social%20media%20content%20with%20influencer%20marketing%20aesthetic%20warm%20inviting%20atmosphere%20professional%20culinary%20presentation&width=900&height=600&seq=eve-cover-v2&orientation=landscape',
+    coverImage: 'https://readdy.ai/api/search-image?query=modern%20cloud%20kitchen%20food%20delivery%20brand%20with%20delicious%20gourmet%20meals%20beautifully%20plated%20dishes%20contemporary%20food%20photography%20vibrant%20social%20media%20content%20with%20influencer%20marketing%20aesthetic%20warm%20inviting%20atmosphere%20professional%20culinary%20presentation&width=900&height=600&seq=eve-cover-v2&orientation=landscape',
     tags: ['Marketing Promotions', 'UGC Strategy', 'Influencer Marketing', 'Content Series'],
     metrics: [
       { label: 'Sales Growth', value: '+180%' },
@@ -268,8 +268,8 @@ export const defaultProjects: Project[] = [
       'We developed a sophisticated brand identity that signals exclusivity. The creator network strategy focused on quality over quantity, while strategic partnerships with Quidax and Amazon provided creators with monetization tools and fans with premium perks.',
     advantageGained:
       'Elite Stans onboarded 120+ verified creators within 6 months. The platform grew to 25K+ active subscribers with an average subscription value of ₦3,500. Partnerships with Quidax and Amazon added ₦15M+ in creator earnings. Retention rate hit 72%.',
-    image: 'https://static.readdy.ai/image/f4a2a26b11f27f3319c3aa0e3efbc59d/elite-stans-platform.jpg',
-    coverImage: 'https://static.readdy.ai/image/f4a2a26b11f27f3319c3aa0e3efbc59d/elite-cover.jpg',
+    image: 'https://storage.helloreaddy.io/project_files/704cdbcc-58e1-4abd-9d0c-a8130fbaca06/8d3fca0a-cb74-4530-83bf-582b846e6eba_compressed_WhatsApp-Image-2024-11-12-at-14.46.00_13348e8e.webp',
+    coverImage: 'https://storage.helloreaddy.io/project_files/704cdbcc-58e1-4abd-9d0c-a8130fbaca06/8d3fca0a-cb74-4530-83bf-582b846e6eba_compressed_WhatsApp-Image-2024-11-12-at-14.46.00_13348e8e.webp',
     tags: ['Brand Rebrand', 'Creator Network', 'Partnerships', 'Platform Strategy'],
     metrics: [
       { label: 'Verified Creators', value: '120+' },
