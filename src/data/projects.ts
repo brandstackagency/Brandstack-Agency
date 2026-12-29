@@ -15,6 +15,10 @@ export interface Project {
   color: string;
   slug: string;
   website?: string;
+  logo?: string;
+  comingSoon?: boolean;
+  teaser?: string;
+  gradient?: [string, string];
   services: string[];
 }
 
@@ -338,4 +342,37 @@ export function getCoverImage(projectId: number, defaultImage: string): string {
   } catch {
     return defaultImage;
   }
+}
+
+// Compatibility helpers used by the newer, recovered story components.
+function hexChannels(color: string): [number, number, number] | null {
+  const raw = color.trim().replace(/^#/, '');
+  const hex = raw.length === 3 ? [...raw].map((c) => c + c).join('') : raw;
+  if (!/^[0-9a-f]{6}$/i.test(hex)) return null;
+  return [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16)) as [number, number, number];
+}
+
+export function isLightColor(color: string): boolean {
+  const rgb = hexChannels(color);
+  if (!rgb) return false;
+  const luminance = rgb.map((v) => {
+    const c = v / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * luminance[0] + 0.7152 * luminance[1] + 0.0722 * luminance[2] > 0.45;
+}
+
+export function readableAccent(color: string): string {
+  const rgb = hexChannels(color);
+  if (!rgb) return '#C7CDD6';
+  // Keep the original accent, lifting very dark brand colours so they remain visible.
+  if (Math.max(...rgb) >= 155) return color;
+  const lifted = rgb.map((c) => Math.round(c * 0.55 + 255 * 0.45));
+  return `#${lifted.map((c) => c.toString(16).padStart(2, '0')).join('')}`;
+}
+
+export function getBrandGradient(project: Project): string {
+  const start = project.gradient?.[0] || project.color;
+  const end = project.gradient?.[1] || project.color;
+  return `linear-gradient(135deg, ${start}, ${end})`;
 }
